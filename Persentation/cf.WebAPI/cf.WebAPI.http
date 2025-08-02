@@ -1,0 +1,6 @@
+@cf.WebAPI_HostAddress = http://localhost:5032
+
+GET {{cf.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
